@@ -1,0 +1,7 @@
+# No se necesitan dependencias externas para esta aplicación básica
+# Pero puedes agregarlas aquí cuando las necesites
+# requirements.txt
+tkinter
+openpyxl
+pandas
+numpy

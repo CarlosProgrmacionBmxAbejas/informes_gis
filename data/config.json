@@ -1,0 +1,7 @@
+{
+    "bat_path_directa": "C:/Users/exsscacacere/Documents/soporte_gis/scripts_python/PythonGEObat/Validacion_CAMDIR.bat",
+    "destination_path_directa": "C:/Users/exsscacacere/Documents/archivo_procesado.xlsx",
+    "bat_path_indirecta": "C:/Users/exsscacacere/Documents/soporte_gis/scripts_python/PythonGEObat/Validacion_CAMIN.bat",
+    "destination_path_indirecta": "C:/Users/exsscacacere/Documents/archivo_procesado_indirecta.xlsx",
+    "python_script_indirecta": "C:/Users/exsscacacere/Documents/soporte_gis/scripts_python/scrip_coordenadas_clientesinderecta/scrip_coordenadas_clientesinderecta/PY_Validacion_CAM/Validacion_CAM"
+}
